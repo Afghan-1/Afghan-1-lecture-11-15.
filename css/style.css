@@ -1,0 +1,103 @@
+:root {
+    --primary-color: darkblue;
+    --hover-color: purple;
+    --bg-light: #eeeeee;
+    --text-color: #000;
+    --white: #ffffff;
+
+    --padding-sm: 0.5rem;
+    --padding-md: 1rem;
+    --padding-lg: 1.5rem;
+
+    --radius: 6px;
+    --transition: 0.3s ease;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: var(--text-color);
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-decoration: none;
+    padding: var(--padding-sm) var(--padding-md);
+    border-radius: var(--radius);
+    transition: var(--transition);
+    font-size: 1rem;
+}
+
+.btn:hover {
+    background-color: var(--hover-color);
+    opacity: 0.8;
+}
+
+.search-line {
+    background-color: var(--bg-light);
+    padding: var(--padding-lg) var(--padding-md);
+}
+
+.search-line-container {
+    max-width: 1200px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.search-text {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+.search-form input {
+    padding: var(--padding-sm);
+    font-size: 1rem;
+    width: 250px;
+    max-width: 100%;
+    border: 1px solid #ccc;
+    border-radius: var(--radius);
+}
+
+/* Мобільні (375px і більше) */
+@media (max-width: 768px) {
+    .search-line-container {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+
+    .search-form {
+        width: 100%;
+    }
+
+    .search-form input {
+        width: 100%;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 1rem;
+    }
+}
+
+/* Дуже маленькі екрани (375px) */
+@media (max-width: 400px) {
+    .search-text {
+        font-size: 1rem;
+    }
+
+    .search-form input {
+        font-size: 0.9rem;
+    }
+}
